@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    image: ris-lab7-8-v8-api
+    ports:
+      - "5180:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Docker          # не Production — Swagger включён
+      ConnectionStrings__Courses: "Data Source=/data/courses.db"
+      Auth__SigningKey: ${AUTH_SIGNING_KEY}    # секрет из файла .env, который создаёт run.sh
+    volumes:
+      - courses-data:/data
+
+volumes:
+  courses-data:

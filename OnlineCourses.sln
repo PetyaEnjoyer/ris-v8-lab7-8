@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{61824468-DFC2-4C74-B916-09F4A89E2B08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.Data", "src\OnlineCourses.Data\OnlineCourses.Data.csproj", "{4EA9ACF4-EE14-49AC-BF9B-D716CE5A34CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.Api", "src\OnlineCourses.Api\OnlineCourses.Api.csproj", "{5A3AB948-DFEE-45F5-9F13-08AE7E7377E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4EA9ACF4-EE14-49AC-BF9B-D716CE5A34CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EA9ACF4-EE14-49AC-BF9B-D716CE5A34CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EA9ACF4-EE14-49AC-BF9B-D716CE5A34CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EA9ACF4-EE14-49AC-BF9B-D716CE5A34CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A3AB948-DFEE-45F5-9F13-08AE7E7377E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A3AB948-DFEE-45F5-9F13-08AE7E7377E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A3AB948-DFEE-45F5-9F13-08AE7E7377E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A3AB948-DFEE-45F5-9F13-08AE7E7377E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4EA9ACF4-EE14-49AC-BF9B-D716CE5A34CA} = {61824468-DFC2-4C74-B916-09F4A89E2B08}
+		{5A3AB948-DFEE-45F5-9F13-08AE7E7377E5} = {61824468-DFC2-4C74-B916-09F4A89E2B08}
+	EndGlobalSection
+EndGlobal
